@@ -165,6 +165,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Madanmishra45/DSA/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/Madanmishra45/DSA/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
 | [0162-find-peak-element](https://github.com/Madanmishra45/DSA/tree/master/0162-find-peak-element) |
+| [0174-dungeon-game](https://github.com/Madanmishra45/DSA/tree/master/0174-dungeon-game) |
 | [0179-largest-number](https://github.com/Madanmishra45/DSA/tree/master/0179-largest-number) |
 | [0260-single-number-iii](https://github.com/Madanmishra45/DSA/tree/master/0260-single-number-iii) |
 | [0322-coin-change](https://github.com/Madanmishra45/DSA/tree/master/0322-coin-change) |
@@ -444,6 +445,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0139-word-break](https://github.com/Madanmishra45/DSA/tree/master/0139-word-break) |
 | [0140-word-break-ii](https://github.com/Madanmishra45/DSA/tree/master/0140-word-break-ii) |
 | [0152-maximum-product-subarray](https://github.com/Madanmishra45/DSA/tree/master/0152-maximum-product-subarray) |
+| [0174-dungeon-game](https://github.com/Madanmishra45/DSA/tree/master/0174-dungeon-game) |
 | [0233-number-of-digit-one](https://github.com/Madanmishra45/DSA/tree/master/0233-number-of-digit-one) |
 | [0279-perfect-squares](https://github.com/Madanmishra45/DSA/tree/master/0279-perfect-squares) |
 | [0322-coin-change](https://github.com/Madanmishra45/DSA/tree/master/0322-coin-change) |
@@ -496,6 +498,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0064-minimum-path-sum](https://github.com/Madanmishra45/DSA/tree/master/0064-minimum-path-sum) |
 | [0074-search-a-2d-matrix](https://github.com/Madanmishra45/DSA/tree/master/0074-search-a-2d-matrix) |
 | [0085-maximal-rectangle](https://github.com/Madanmishra45/DSA/tree/master/0085-maximal-rectangle) |
+| [0174-dungeon-game](https://github.com/Madanmishra45/DSA/tree/master/0174-dungeon-game) |
 | [0835-image-overlap](https://github.com/Madanmishra45/DSA/tree/master/0835-image-overlap) |
 | [0994-rotting-oranges](https://github.com/Madanmishra45/DSA/tree/master/0994-rotting-oranges) |
 | [1267-count-servers-that-communicate](https://github.com/Madanmishra45/DSA/tree/master/1267-count-servers-that-communicate) |
